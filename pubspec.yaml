@@ -1,0 +1,28 @@
+name: echoplay
+description: A modern local audio player
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.9.36
+  path_provider: ^2.0.14
+  permission_handler: ^11.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  fl_chart: ^0.65.0
+  provider: ^6.1.2
+  file_picker: any
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/Kai Angel feat. 9mice - Lipstick.mp3
